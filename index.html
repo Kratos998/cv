@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cursor Reflex Game</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="app__header">
+        <h1>Cursor Reflex Game</h1>
+        <p>Hit the highlighted tile before it moves. Score as high as you can in 30 seconds.</p>
+      </header>
+
+      <section class="stats" aria-live="polite">
+        <div class="stat-card">
+          <span class="stat-label">Score</span>
+          <strong id="score">0</strong>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Time</span>
+          <strong><span id="time-left">30</span>s</strong>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Best</span>
+          <strong id="best-score">0</strong>
+        </div>
+      </section>
+
+      <section class="controls">
+        <button id="start-button" type="button">Start Game</button>
+        <button id="restart-button" type="button" disabled>Restart</button>
+      </section>
+
+      <p id="message" class="message">Press Start to play.</p>
+
+      <section class="board-wrap">
+        <h2 class="board-title">Game Board</h2>
+        <div id="board" class="board" role="grid" aria-label="Game board"></div>
+      </section>
+    </main>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>
